@@ -125,7 +125,80 @@ footer{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:center;
     outline:3px solid rgba(22,80,184,.16);
     border-color:var(--blue);
 }
+/* =========================================
+   WHATSAPP AND CALL ACTION BUTTONS
+   ========================================= */
 
+.contact-action-buttons{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:12px;
+    margin:22px 0 24px;
+}
+
+.contact-icon-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+
+    min-height:48px;
+    padding:12px 22px;
+
+    border-radius:50px;
+
+    font-family:"Inter",Arial,sans-serif;
+    font-size:.88rem;
+    font-weight:700;
+
+    color:#ffffff !important;
+    text-decoration:none;
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease,
+        background .2s ease;
+}
+
+.contact-icon-btn svg{
+    width:23px;
+    height:23px;
+    flex-shrink:0;
+}
+
+/* WhatsApp */
+
+.whatsapp-icon-btn{
+    background:#128C4A;
+    box-shadow:0 8px 22px rgba(18,140,74,.25);
+}
+
+.whatsapp-icon-btn:hover{
+    background:#0F773F;
+    transform:translateY(-2px);
+    box-shadow:0 12px 28px rgba(18,140,74,.35);
+}
+
+/* Call */
+
+.call-icon-btn{
+    background:#1650B8;
+    box-shadow:0 8px 22px rgba(22,80,184,.25);
+}
+
+.call-icon-btn:hover{
+    background:#0A2A66;
+    transform:translateY(-2px);
+    box-shadow:0 12px 28px rgba(22,80,184,.35);
+}
+
+/* Keyboard accessibility */
+
+.contact-icon-btn:focus-visible{
+    outline:3px solid #C49A2C;
+    outline-offset:4px;
+}
 
 @media(max-width:1040px){
 
@@ -188,7 +261,25 @@ footer{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:center;
     grid-template-columns:1fr;
   }
 }
+/* WhatsApp and Call on mobile */
 
+.contact-action-buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:18px 0 22px;
+}
+
+.contact-icon-btn{
+    flex:1 1 130px;
+    padding:12px 15px;
+    font-size:.82rem;
+}
+
+.contact-icon-btn svg{
+    width:21px;
+    height:21px;
+}
 
 @media(max-width:760px){
 
@@ -776,5 +867,97 @@ section[id]{
 
     section[id]{
         scroll-margin-top:92px;
+    }
+}
+/* =========================================
+   WHATSAPP AND CALL BUTTONS
+   ========================================= */
+
+.contact-action-buttons{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:14px;
+    margin:22px 0 25px;
+}
+
+/* Both buttons */
+
+.contact-action-buttons .contact-icon-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+
+    min-height:48px;
+    padding:12px 24px;
+
+    background:#128C4A;
+    color:#ffffff !important;
+
+    border:1px solid #128C4A;
+    border-radius:50px;
+
+    font-family:"Inter",Arial,sans-serif;
+    font-size:.9rem;
+    font-weight:700;
+
+    text-decoration:none !important;
+
+    box-shadow:0 8px 22px rgba(18,140,74,.25);
+
+    transition:
+        background .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+/* Both icons */
+
+.contact-action-buttons .contact-icon-btn svg{
+    display:block;
+    width:23px;
+    height:23px;
+    flex-shrink:0;
+    color:#ffffff;
+}
+
+/* Hover effect */
+
+.contact-action-buttons .contact-icon-btn:hover{
+    background:#0F773F;
+    color:#ffffff !important;
+    border-color:#0F773F;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 12px 28px rgba(18,140,74,.35);
+}
+
+/* Keyboard focus */
+
+.contact-action-buttons .contact-icon-btn:focus-visible{
+    outline:3px solid #C49A2C;
+    outline-offset:4px;
+}
+
+/* Mobile */
+
+@media(max-width:760px){
+
+    .contact-action-buttons{
+        gap:10px;
+        margin:18px 0 22px;
+    }
+
+    .contact-action-buttons .contact-icon-btn{
+        flex:1 1 130px;
+        padding:12px 14px;
+        font-size:.82rem;
+    }
+
+    .contact-action-buttons .contact-icon-btn svg{
+        width:21px;
+        height:21px;
     }
 }
